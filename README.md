@@ -1,193 +1,178 @@
-<a href="https://updatedportfoloiwebsite.netlify.app/">
-  <img src="assets/hero.svg" width="100%" alt="Tariful Hoque. Computer Science graduate working on machine learning, data science and UI/UX. Open to AI/ML roles, Dhaka, Bangladesh.">
-</a>
-
 <p align="center">
-  <a href="https://updatedportfoloiwebsite.netlify.app/"><img src="assets/btn-portfolio.svg" height="46" alt="Visit portfolio"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/tariful-hoque-582321259/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"></a>&nbsp;
-  <a href="mailto:tarifulhoque347@gmail.com"><img src="assets/btn-email.svg" height="46" alt="Email me"></a>
+  <img src="assets/bp-hero.svg" width="100%" alt="Blueprint drawing: the name Tariful Hoque is drawn in outline. CSE graduate, East West University. AI and ML, full-stack, SQA and security. A system diagram shows how every app ships: browser, edge API, LLM or RAG, database, tests and deploy. Red note: open to AI/ML roles.">
 </p>
 
-<img src="assets/ticker.svg" width="100%" alt="Stack: Machine Learning, scikit-learn, Python, FastAPI, RAG, FAISS, Claude API, Data Analysis, Data Visualization, JavaScript, PWA, Chart.js, Figma, UI/UX, Docker, GitHub Actions.">
-
-<img src="assets/divider-wave.svg" width="100%" alt="">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/head-about-dark.svg">
-  <img src="assets/head-about-light.svg" width="100%" alt="01 · About: I care about what a model predicts, and why.">
-</picture>
-
-I studied Computer Science and Engineering at **East West University**, Dhaka. My work sits where **machine learning, data and design** meet: I like taking a problem from its definition and the data behind it, through model building, to a result someone can actually use.
-
-My capstone predicts Dhaka's air quality from seven IoT sensor readings with a **Random Forest**, and it now runs as a [live web app](https://airqualitypredictionapp.netlify.app/). Alongside ML, I design interfaces in Figma, build browser-based product prototypes, and most recently built a grounded RAG service that refuses to guess.
-
-**How I work** &nbsp;`Define` → `Understand the data` → `Model` → `Evaluate` → `Deliver`
-
-> [!TIP]
-> **Open to AI/ML-focused roles**, data projects and research collaborations. Email is the quickest way to reach me.
-
-<img src="assets/status.svg" width="100%" alt="Terminal: whoami, Tariful Hoque, CSE graduate from East West University. Focus: machine learning, data science, grounded LLMs and UI/UX. Shipped: MessMate BD, DocuSense RAG, Air Quality app, AgriCycle, CareerPilot AI, EcoBin, Pulse. Status: open to AI/ML roles.">
-
-<img src="assets/numbers.svg" width="100%" alt="By the numbers: 62K+ sensor readings in the capstone dataset, 7 input features, 4 models compared, 3 live product prototypes.">
-
-<details>
-<summary><b>Currently exploring</b></summary>
-<br>
-
-- Real-time machine learning on low-cost IoT sensor data
-- End-to-end machine learning workflows, from data understanding to evaluation
-- Grounded LLM answers: retrieval, citations and knowing when to say "I don't know"
-- Data analysis and visualization
-
-</details>
-
-<img src="assets/divider-wave.svg" width="100%" alt="">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/head-featured-dark.svg">
-  <img src="assets/head-featured-light.svg" width="100%" alt="02 · Featured research: Predicting air quality, live on the web.">
-</picture>
-
-### [Air Quality Prediction using Machine Learning and AI](https://github.com/Majortarif/Air-Quality-Prediction-using-Machine-Learning-and-AI)
-
 <p align="center">
-  <a href="https://airqualitypredictionapp.netlify.app/"><img src="https://img.shields.io/badge/Live_app-airqualitypredictionapp.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Open the live app"></a>
-  <a href="https://github.com/Majortarif/Air-Quality-Prediction-using-Machine-Learning-and-AI"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code on GitHub"></a>
+  <a href="https://myupdatedpersonalportfoloiwebsite.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-ff6b5b?style=for-the-badge&logo=googlechrome&logoColor=0d2847" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/tariful-hoque-582321259/"><img src="https://img.shields.io/badge/LinkedIn-ff6b5b?style=for-the-badge&logoColor=0d2847" alt="LinkedIn"></a>
+  <a href="mailto:tarifulhoque347@gmail.com"><img src="https://img.shields.io/badge/Email-ff6b5b?style=for-the-badge&logo=gmail&logoColor=0d2847" alt="Email"></a>
+  <a href="https://internshipportfoloi2.netlify.app/"><img src="https://img.shields.io/badge/Internship_log-0d2847?style=for-the-badge&logo=bookstack&logoColor=e6f0ff" alt="Internship log"></a>
+  <a href="https://github.com/LCTarif"><img src="https://img.shields.io/badge/@LCTarif-0d2847?style=for-the-badge&logo=github&logoColor=e6f0ff" alt="GitHub LCTarif"></a>
+  <a href="https://github.com/tariful-hoque-dev"><img src="https://img.shields.io/badge/@tariful--hoque--dev-0d2847?style=for-the-badge&logo=github&logoColor=e6f0ff" alt="GitHub tariful-hoque-dev"></a>
 </p>
 
-<img src="assets/featured-pipeline.svg" width="100%" alt="Capstone pipeline: 7 sensor inputs (PM2.5, PM10, NO2, O3, CO, temperature, humidity) are cleaned and labelled with the US EPA AQI, 4 models are compared (Random Forest, LightGBM, KNN, SVM), and the Random Forest runs in a web app that shows live AQI and alerts.">
+## `01` Spec sheet
+
+I am **Tariful Hoque**, a Computer Science and Engineering graduate from **East West University**, Dhaka. I build web apps with AI inside, train and test machine learning models, and then try to break what I built before anyone else does. Every project below has a link you can open.
 
 | | |
 |---|---|
-| **Problem** | Air pollution is a major public-health risk and Dhaka regularly ranks among the most polluted cities in the world, yet real-time systems that forecast air quality accurately remain sparse. |
-| **Data** | 62,188 readings from our own low-cost IoT node in Badda and Aftabnagar, Dhaka: PM2.5, PM10, NO₂, O₃, CO, temperature and humidity (PMSA003, MQ-7, MQ-131, MEMS NO₂, DHT22). |
-| **Approach** | Cleaning and US EPA AQI labelling, then regression models trained and compared: Random Forest, LightGBM, KNN and SVM. |
-| **Outcome** | Random Forest reached **R² 0.9933 (RMSE 3.41)** on a time-ordered held-out test. PM2.5 drives almost all of the prediction. |
-| **Live app** | A real-time Dhaka dashboard: US EPA AQI gauge, the Random Forest running in the browser, 24-hour forecast, health advice and alerts, live Open-Meteo data, an ESP32 sensor mode and English/বাংলা. |
+| **Now** | IT Intern at **YSSE**, AI Integration & Cybersecurity wing (Sep 2026 – present) |
+| **Current op** | **Team Lead, Group 5** at YSSE INNOVATION 1.0, the inter-wing hackathon (Dec 2026) |
+| **Studied** | B.Sc. in CSE, East West University. Thesis: air quality prediction for Dhaka with machine learning |
+| **Focus** | AI and ML engineering, full-stack web, software QA and AI security |
+| **Shipped** | 16 projects, 9 live on the web, 353 automated tests across the two biggest |
+| **Where my code lives** | This account is home. Games and Jachai are on [@LCTarif](https://github.com/LCTarif), team work on [@tariful-hoque-dev](https://github.com/tariful-hoque-dev) |
 
-<a href="https://airqualitypredictionapp.netlify.app/">
-  <img src="https://raw.githubusercontent.com/Majortarif/Air-Quality-Prediction-using-Machine-Learning-and-AI/main/docs/screenshots/dashboard-dark.png" width="100%" alt="Live air quality dashboard: AQI gauge, Random Forest check and pollutant cards.">
-</a>
+**How I work** &nbsp;`Define` → `Understand the data` → `Build` → `Test` → `Ship` → `Fix what users find`
 
-<p align="center">
-  <a href="https://airqualitypredictionapp.netlify.app/"><b>Live demo ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Majortarif/Air-Quality-Prediction-using-Machine-Learning-and-AI"><b>Source ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://drive.google.com/drive/folders/10eSsJFSNciL62RBukbYIgn-VzT1FQ4fR"><b>Report & project files ↗</b></a>
-</p>
+> [!TIP]
+> **Open to AI/ML, full-stack and QA roles.** Email is the quickest way to reach me.
 
-<sub>Team of three · CSE400C capstone, East West University · Supervised by Dr. Tania Sultana</sub>
+## `02` Flagship builds
 
-<img src="assets/divider-wave.svg" width="100%" alt="">
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://jachai-fact-check.vercel.app"><img src="assets/shots/shot-jachai.jpg" alt="Jachai (যাচাই) · AI fact-check hub screenshot" width="100%"></a>
+<h3>Jachai (যাচাই) · AI fact-check hub</h3>
+A Bangla fake-news hub built across my whole internship: a Gemini claim analyzer, a RAG evidence checker that says "not found" instead of guessing, human review, and an AI security assessment with the fixes shipped.
+<br><br>
+<code>Gemini API</code> <code>RAG</code> <code>Vercel</code> <code>Playwright</code>
+<br><br>
+<b>74 tests · 34/34 SQA bugs fixed · 4 High risks closed</b><br><a href="https://jachai-fact-check.vercel.app"><b>▸ Live</b></a> · <a href="https://github.com/LCTarif/jachai-ai-fake-news-hub">Source</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://beporowa.netlify.app"><img src="assets/shots/beporowa.webp" alt="বেপরোয়া · open-world browser racer screenshot" width="100%"></a>
+<h3>বেপরোয়া · open-world browser racer</h3>
+A Bangla-first street racer in a Dhaka-like city painted in rickshaw-art colours: traffic, police chases, ten rivals, monsoon floods, load-shedding and a Bangla radio DJ.
+<br><br>
+<code>TypeScript</code> <code>Three.js</code> <code>Rapier</code> <code>Web Audio</code>
+<br><br>
+<b>7 stages · 279 tests · v0.7.0</b><br><a href="https://beporowa.netlify.app"><b>▸ Live</b></a> · <a href="https://github.com/LCTarif/beporowa">Source</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://messmate-bd.netlify.app"><img src="assets/shots/shot-messmate.jpg" alt="MessMate BD · life in a bachelor mess screenshot" width="100%"></a>
+<h3>MessMate BD · life in a bachelor mess</h3>
+Meals, bazar, bills and a shared wallet for messes in Dhaka, with Google and email login, Bangla and English, and row-level security per mess.
+<br><br>
+<code>Next.js</code> <code>Supabase</code> <code>PostgreSQL</code> <code>PWA</code>
+<br><br>
+<a href="https://messmate-bd.netlify.app"><b>▸ Live</b></a> · <a href="https://github.com/Majortarif/messmate-bd">Source</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://airqualitypredictionapp.netlify.app/"><img src="assets/shots/shot-aqi.jpg" alt="Air Quality Prediction · my thesis, live screenshot" width="100%"></a>
+<h3>Air Quality Prediction · my thesis, live</h3>
+Dhaka's US EPA AQI from 62,188 sensor readings. Random Forest compared with LightGBM, KNN and SVM, and a Random Forest check that runs in the browser.
+<br><br>
+<code>Python</code> <code>scikit-learn</code> <code>LightGBM</code> <code>Chart.js</code>
+<br><br>
+<a href="https://airqualitypredictionapp.netlify.app/"><b>▸ Live</b></a> · <a href="https://github.com/Majortarif/Air-Quality-Prediction-using-Machine-Learning-and-AI">Source</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://majortarif.github.io/CareerPilot-AI-AI-Powered-Career-Skill-Intelligence-Platform/"><img src="assets/shots/shot-careerpilot.jpg" alt="CareerPilot AI · career intelligence screenshot" width="100%"></a>
+<h3>CareerPilot AI · career intelligence</h3>
+CV and job analysis, skill gaps, a 12-week roadmap and an application tracker. The AI is simulated and labelled as such, ready for a real backend.
+<br><br>
+<code>Tailwind</code> <code>JavaScript</code> <code>Docker</code> <code>nginx</code>
+<br><br>
+<a href="https://majortarif.github.io/CareerPilot-AI-AI-Powered-Career-Skill-Intelligence-Platform/"><b>▸ Live</b></a> · <a href="https://github.com/Majortarif/CareerPilot-AI-AI-Powered-Career-Skill-Intelligence-Platform">Source</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Majortarif/AgriCycle"><img src="assets/shots/agricycle.webp" alt="AgriCycle · offline farm app screenshot" width="100%"></a>
+<h3>AgriCycle · offline farm app</h3>
+A Bangla-first progressive web app for farmers that keeps working without internet: crop waste marketplace, recycling, a voice helper and progress badges.
+<br><br>
+<code>PWA</code> <code>JavaScript</code> <code>Web Speech API</code> <code>Chart.js</code>
+<br><br>
+<a href="https://github.com/Majortarif/AgriCycle">Source</a>
+</td>
+</tr>
+</table>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/head-work-dark.svg">
-  <img src="assets/head-work-light.svg" width="100%" alt="03 · Selected work: Things I have trained, designed and shipped.">
-</picture>
+## `03` Every project, all three accounts
 
-<a href="https://messmate-bd.netlify.app/">
-  <img src="assets/project-messmate.svg" width="100%" alt="MessMate BD: live multi-tenant Next.js and Supabase app for bachelor messes in Dhaka with meals, a ledger-based wallet, bill splits, housing, roommates and Care, isolated per mess by Row Level Security.">
-</a>
-<p align="center">
-  <a href="https://messmate-bd.netlify.app/"><b>Live app ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Majortarif/messmate-bd"><b>Source ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Majortarif/messmate-bd/actions/workflows/ci.yml"><img src="https://github.com/Majortarif/messmate-bd/actions/workflows/ci.yml/badge.svg" alt="CI status" align="center"></a>
-</p>
+| Project | What it is | Stack | Account | Status | Links |
+|---|---|---|---|---|---|
+| **Jachai (যাচাই)** | AI fake-news hub: Gemini analyzer, RAG checker, AI security | JS, Gemini, RAG, Vercel | [@LCTarif](https://github.com/LCTarif) | <img src="https://img.shields.io/badge/LIVE-ff6b5b?style=flat-square" alt="Live"> | [Live](https://jachai-fact-check.vercel.app) · [Code](https://github.com/LCTarif/jachai-ai-fake-news-hub) |
+| **বেপরোয়া (Beporowa)** | Bangla-first open-world browser racer | TypeScript, Three.js, Rapier | [@LCTarif](https://github.com/LCTarif) | <img src="https://img.shields.io/badge/LIVE-ff6b5b?style=flat-square" alt="Live"> | [Live](https://beporowa.netlify.app) · [Code](https://github.com/LCTarif/beporowa) |
+| **MessMate BD** | Meals, bazar, bills and wallet for bachelor messes | Next.js, Supabase | [@Majortarif](https://github.com/Majortarif) | <img src="https://img.shields.io/badge/LIVE-ff6b5b?style=flat-square" alt="Live"> | [Live](https://messmate-bd.netlify.app) · [Code](https://github.com/Majortarif/messmate-bd) |
+| **Air Quality Prediction** | Thesis: Dhaka AQI with machine learning, as a live app | Python, scikit-learn, JS | [@Majortarif](https://github.com/Majortarif) | <img src="https://img.shields.io/badge/LIVE-ff6b5b?style=flat-square" alt="Live"> | [Live](https://airqualitypredictionapp.netlify.app/) · [Code](https://github.com/Majortarif/Air-Quality-Prediction-using-Machine-Learning-and-AI) |
+| **CareerPilot AI** | Career and skill intelligence prototype (simulated AI) | HTML, Tailwind, JS, Docker | [@Majortarif](https://github.com/Majortarif) | <img src="https://img.shields.io/badge/LIVE-ff6b5b?style=flat-square" alt="Live"> | [Live](https://majortarif.github.io/CareerPilot-AI-AI-Powered-Career-Skill-Intelligence-Platform/) · [Code](https://github.com/Majortarif/CareerPilot-AI-AI-Powered-Career-Skill-Intelligence-Platform) |
+| **Pulse: AI Task & Habit Tracker** | Tasks, habits, streaks and an AI coach page | JS, Chart.js | [@Majortarif](https://github.com/Majortarif) | <img src="https://img.shields.io/badge/LIVE-ff6b5b?style=flat-square" alt="Live"> | [Live](https://ai-task-habit-tracker.netlify.app/) · [Code](https://github.com/Majortarif/ai-task-habit-tracker) |
+| **DocuSense RAG** | Grounded RAG service that refuses to guess | FastAPI, FAISS, Docker, CI | [@Majortarif](https://github.com/Majortarif) | <img src="https://img.shields.io/badge/CODE-3d6a9e?style=flat-square" alt="Code"> | [Code](https://github.com/Majortarif/docusense-rag) |
+| **AgriCycle** | Offline-first Bangla farm app (PWA) | JS, PWA, Chart.js | [@Majortarif](https://github.com/Majortarif) | <img src="https://img.shields.io/badge/CODE-3d6a9e?style=flat-square" alt="Code"> | [Code](https://github.com/Majortarif/AgriCycle) |
+| **EcoBin** | Smart waste management dashboard | HTML, Tailwind, JS | [@Majortarif](https://github.com/Majortarif) | <img src="https://img.shields.io/badge/CODE-3d6a9e?style=flat-square" alt="Code"> | [Code](https://github.com/Majortarif/ecobin-smart-waste-dashboard) |
+| **TourBuzz BD** | Group trip planner for Bangladesh | Next.js, Supabase | [@LCTarif](https://github.com/LCTarif) | <img src="https://img.shields.io/badge/IN_PROGRESS-9cc0ea?style=flat-square" alt="In progress"> | [Code](https://github.com/LCTarif/tourbuzz-bd) |
+| **Digital Phonebook** | Contact manager console app | C | [@Majortarif](https://github.com/Majortarif) | <img src="https://img.shields.io/badge/CODE-3d6a9e?style=flat-square" alt="Code"> | [Code](https://github.com/Majortarif/Digital_phone_book) |
+| **AI short ads** | Short promotional ads made with generative AI tools | Generative AI | Drive | <img src="https://img.shields.io/badge/CODE-3d6a9e?style=flat-square" alt="Code"> | [Files](https://drive.google.com/drive/folders/1sht8pv4eu30iUAAp8_G1_nMwnoIfspnC) |
+| **Portfolio 2026** | Projects, experience and photos | HTML, CSS, JS | [@Majortarif](https://github.com/Majortarif) | <img src="https://img.shields.io/badge/LIVE-ff6b5b?style=flat-square" alt="Live"> | [Live](https://myupdatedpersonalportfoloiwebsite.netlify.app/) · [Code](https://github.com/Majortarif/My_portfoloi_website) |
+| **Internship log** | Week-by-week YSSE internship site | HTML, CSS, JS | Netlify | <img src="https://img.shields.io/badge/LIVE-ff6b5b?style=flat-square" alt="Live"> | [Live](https://internshipportfoloi2.netlify.app/) |
+| **Group 5 team repo** | Hackathon team repo with Git and PR rules | GitHub | [@tariful-hoque-dev](https://github.com/tariful-hoque-dev) | <img src="https://img.shields.io/badge/CODE-3d6a9e?style=flat-square" alt="Code"> | [Code](https://github.com/tariful-hoque-dev/group5-ysse-innovation) |
+| **g5-practice** | Team practice app for PRs and auto deploys | React, Vite, Vitest, Vercel | [@tariful-hoque-dev](https://github.com/tariful-hoque-dev) | <img src="https://img.shields.io/badge/LIVE-ff6b5b?style=flat-square" alt="Live"> | [Live](https://g5-practice.vercel.app) · [Code](https://github.com/tariful-hoque-dev/g5-practice) |
 
-<a href="https://beporowa.netlify.app/">
-  <img src="assets/project-beporowa.svg" width="100%" alt="Beporowa: a live Bangla-first open-world street racer for the browser, built with TypeScript, Three.js and Rapier physics, with police chases, monsoon floods, ghosts, daily challenges and online leaderboards.">
-</a>
-<p align="center">
-  <a href="https://beporowa.netlify.app/"><b>Play now ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Majortarif/beporowa"><b>Source ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/LCTarif/beporowa/releases/tag/v0.7.0"><b>Release v0.7.0 ↗</b></a>
-</p>
-
-<a href="https://github.com/Majortarif/docusense-rag">
-  <img src="assets/project-docusense.svg" width="100%" alt="DocuSense RAG: a FastAPI service that answers only from internal documentation (FAISS retrieval, Claude or extractive answers, guardrails, 106 tests, Docker CI).">
-</a>
-<p align="center">
-  <a href="https://github.com/Majortarif/docusense-rag"><b>Source ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Majortarif/docusense-rag/actions/workflows/ci.yml"><img src="https://github.com/Majortarif/docusense-rag/actions/workflows/ci.yml/badge.svg" alt="CI status" align="center"></a>
-</p>
-
-<a href="https://greencycle-farm.netlify.app/">
-  <img src="assets/project-agricycle.svg" width="100%" alt="AgriCycle: offline-first Bangla PWA for smallholder farmers with a farmer–buyer marketplace, crop-waste recycling matcher, green rewards and a Bangla farming advisor.">
-</a>
-<p align="center">
-  <a href="https://greencycle-farm.netlify.app/"><b>Live demo ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Majortarif/AgriCycle"><b>Source ↗</b></a>
-</p>
-
-<a href="https://majortarif.github.io/CareerPilot-AI-AI-Powered-Career-Skill-Intelligence-Platform/">
-  <img src="assets/project-careerpilot.svg" width="100%" alt="CareerPilot AI: career and skill intelligence prototype with CV and job analysis, skill gaps, a 12-week roadmap and an application tracker.">
-</a>
-<p align="center">
-  <a href="https://majortarif.github.io/CareerPilot-AI-AI-Powered-Career-Skill-Intelligence-Platform/"><b>Live demo ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Majortarif/CareerPilot-AI-AI-Powered-Career-Skill-Intelligence-Platform"><b>Source ↗</b></a>
-</p>
-
-<a href="https://icy-leaf-c41a.tariful-ewu.workers.dev/">
-  <img src="assets/project-ecobin.svg" width="100%" alt="EcoBin 2.0: smart waste bin concept and operations dashboard with 48 simulated bins, waste analytics and route optimization.">
-</a>
-<p align="center">
-  <a href="https://icy-leaf-c41a.tariful-ewu.workers.dev/"><b>Live demo ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Majortarif/ecobin-smart-waste-dashboard"><b>Source ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://drive.google.com/drive/folders/1W-2s4X11G8-sNc0Ek1QOp7l2QCd51YaW"><b>Concept files ↗</b></a>
-</p>
-
-<a href="https://ai-task-habit-tracker.netlify.app/">
-  <img src="assets/project-pulse.svg" width="100%" alt="Pulse: task and habit tracker with streaks, productivity analytics and a rule-based AI coach.">
-</a>
-<p align="center">
-  <a href="https://ai-task-habit-tracker.netlify.app/"><b>Live demo ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Majortarif/ai-task-habit-tracker"><b>Source ↗</b></a>
-</p>
-
-<a href="https://github.com/Majortarif/Digital_phone_book">
-  <img src="assets/project-phonebook.svg" width="100%" alt="Digital Phonebook 2026: C console app with contact CRUD, search, blocking, favourites, statistics and export.">
-</a>
-<p align="center">
-  <a href="https://github.com/Majortarif/Digital_phone_book"><b>Source ↗</b></a>
-</p>
-
-<a href="https://drive.google.com/drive/folders/1sht8pv4eu30iUAAp8_G1_nMwnoIfspnC">
-  <img src="assets/project-ai-ads.svg" width="100%" alt="AI-Powered Short Advertisement Creation: creative ad concepts turned into short-form promotional ads with generative AI tools.">
-</a>
-<p align="center">
-  <a href="https://drive.google.com/drive/folders/1sht8pv4eu30iUAAp8_G1_nMwnoIfspnC"><b>Project files ↗</b></a>
-</p>
-
-<img src="assets/divider-wave.svg" width="100%" alt="">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/head-skills-dark.svg">
-  <img src="assets/head-skills-light.svg" width="100%" alt="04 · Skills: A toolkit backed by evidence.">
-</picture>
-
-<img src="assets/skills.svg" width="100%" alt="Skills grouped into AI and machine learning, applied AI and LLMs, data, programming and web, design and product, and tools and delivery.">
+## `04` Skills and tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,js,html,css,tailwind,c,git,github,githubactions,docker,figma,netlify,cloudflare&perline=14" alt="Python, FastAPI, JavaScript, HTML, CSS, Tailwind CSS, C, Git, GitHub, GitHub Actions, Docker, Figma, Netlify, Cloudflare">
+  <img src="assets/bp-toolchain.svg" width="100%" alt="Toolchain schematic: a chip labelled T. Hoque wired to six blocks: AI and LLM, ML and data, web, game, QA and security, DevOps, each with five tools.">
 </p>
 
-<sub>Every skill above is used in a project on this page or listed on my CV.</sub>
+### What I can do
 
-<img src="assets/divider-wave.svg" width="100%" alt="">
+| Capability | What I can deliver | Proof |
+|---|---|---|
+| **AI integration** | Put an LLM inside a real product: prompts, server-side keys, rate limits, safe fallbacks | Jachai Gemini analyzer |
+| **RAG and retrieval** | Answers grounded in your own documents, with sources, and "not found" instead of guessing | Jachai RAG · DocuSense |
+| **Machine learning** | Clean sensor data, train and compare models, explain results honestly | Air Quality thesis |
+| **Full-stack web** | Frontend, serverless functions, auth and a database, deployed and live | MessMate BD · Jachai · TourBuzz BD |
+| **Game development** | 3D browser game with physics, AI traffic, weather and online races | বেপরোয়া |
+| **SQA and testing** | Test plans, evidence-backed bug reports, API, end-to-end and load tests | 3 SQA reports (25, 34 and 22 bugs) |
+| **AI security** | Find and fix prompt injection, key exposure, abuse and privacy risks | 15 risks found, 4 High fixed live |
+| **Automation and data ops** | Sheets, Forms and Looker Studio pipelines, Apps Script, no-code flows | Jachai data pipeline |
+| **UI/UX** | Bangla-first, accessible interfaces with their own look | বেপরোয়া · Jachai · Portfolio |
+| **Leadership** | Plan the work, split it into lanes, keep a team shipping | Group 5 lead |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/head-experience-dark.svg">
-  <img src="assets/head-experience-light.svg" width="100%" alt="05 · Experience: Research, product building and leadership.">
-</picture>
+### All 93 tools I have used
 
-<img src="assets/experience.svg" width="100%" alt="2026, self-directed product builder: MessMate BD (a live Next.js and Supabase app), DocuSense RAG, CareerPilot AI and Pulse. 2025, capstone research at East West University (CSE400C). Two years each volunteering with the EWU Robotics, Science and Telecommunication clubs.">
+| Area | Tools | Used in |
+|---|---|---|
+| **Languages** | <img src="https://img.shields.io/badge/Python-0d2847?style=flat-square&logo=python&logoColor=e6f0ff" alt="Python"> <img src="https://img.shields.io/badge/JavaScript-0d2847?style=flat-square&logo=javascript&logoColor=e6f0ff" alt="JavaScript"> <img src="https://img.shields.io/badge/TypeScript-0d2847?style=flat-square&logo=typescript&logoColor=e6f0ff" alt="TypeScript"> <img src="https://img.shields.io/badge/SQL-0d2847?style=flat-square&logo=postgresql&logoColor=e6f0ff" alt="SQL"> <img src="https://img.shields.io/badge/C-0d2847?style=flat-square&logo=c&logoColor=e6f0ff" alt="C"> <img src="https://img.shields.io/badge/HTML5-0d2847?style=flat-square&logo=html5&logoColor=e6f0ff" alt="HTML5"> <img src="https://img.shields.io/badge/CSS-0d2847?style=flat-square&logo=css&logoColor=e6f0ff" alt="CSS"> | Every project |
+| **Frontend** | <img src="https://img.shields.io/badge/React-0d2847?style=flat-square&logo=react&logoColor=e6f0ff" alt="React"> <img src="https://img.shields.io/badge/Next.js-0d2847?style=flat-square&logo=nextdotjs&logoColor=e6f0ff" alt="Next.js"> <img src="https://img.shields.io/badge/Vite-0d2847?style=flat-square&logo=vite&logoColor=e6f0ff" alt="Vite"> <img src="https://img.shields.io/badge/Tailwind_CSS-0d2847?style=flat-square&logo=tailwindcss&logoColor=e6f0ff" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/shadcn/ui-0d2847?style=flat-square&logo=shadcnui&logoColor=e6f0ff" alt="shadcn/ui"> <img src="https://img.shields.io/badge/Chart.js-0d2847?style=flat-square&logo=chartdotjs&logoColor=e6f0ff" alt="Chart.js"> <img src="https://img.shields.io/badge/Leaflet-0d2847?style=flat-square&logo=leaflet&logoColor=e6f0ff" alt="Leaflet"> <img src="https://img.shields.io/badge/PWA-0d2847?style=flat-square&logo=pwa&logoColor=e6f0ff" alt="PWA"> <img src="https://img.shields.io/badge/Web_Speech_API-0d2847?style=flat-square" alt="Web Speech API"> <img src="https://img.shields.io/badge/i18n_%28Bangla_%2B_English%29-0d2847?style=flat-square" alt="i18n (Bangla + English)"> | MessMate, TourBuzz, CareerPilot, AgriCycle, Air Quality, Jachai |
+| **Game development** | <img src="https://img.shields.io/badge/Three.js-0d2847?style=flat-square&logo=threedotjs&logoColor=e6f0ff" alt="Three.js"> <img src="https://img.shields.io/badge/WebGL2-0d2847?style=flat-square&logo=webgl&logoColor=e6f0ff" alt="WebGL2"> <img src="https://img.shields.io/badge/Rapier_physics-0d2847?style=flat-square" alt="Rapier physics"> <img src="https://img.shields.io/badge/Web_Audio-0d2847?style=flat-square" alt="Web Audio"> <img src="https://img.shields.io/badge/Procedural_generation-0d2847?style=flat-square" alt="Procedural generation"> <img src="https://img.shields.io/badge/WebSocket-0d2847?style=flat-square" alt="WebSocket"> | বেপরোয়া |
+| **Backend and database** | <img src="https://img.shields.io/badge/Node.js-0d2847?style=flat-square&logo=nodedotjs&logoColor=e6f0ff" alt="Node.js"> <img src="https://img.shields.io/badge/Netlify_Functions-0d2847?style=flat-square&logo=netlify&logoColor=e6f0ff" alt="Netlify Functions"> <img src="https://img.shields.io/badge/Vercel_Functions-0d2847?style=flat-square&logo=vercel&logoColor=e6f0ff" alt="Vercel Functions"> <img src="https://img.shields.io/badge/Supabase-0d2847?style=flat-square&logo=supabase&logoColor=e6f0ff" alt="Supabase"> <img src="https://img.shields.io/badge/PostgreSQL-0d2847?style=flat-square&logo=postgresql&logoColor=e6f0ff" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Row_Level_Security-0d2847?style=flat-square" alt="Row Level Security"> <img src="https://img.shields.io/badge/FastAPI-0d2847?style=flat-square&logo=fastapi&logoColor=e6f0ff" alt="FastAPI"> <img src="https://img.shields.io/badge/REST_APIs-0d2847?style=flat-square" alt="REST APIs"> | Jachai, MessMate, TourBuzz, বেপরোয়া online races, DocuSense |
+| **AI and LLM** | <img src="https://img.shields.io/badge/Gemini_API-0d2847?style=flat-square&logo=googlegemini&logoColor=e6f0ff" alt="Gemini API"> <img src="https://img.shields.io/badge/Google_AI_Studio-0d2847?style=flat-square&logo=google&logoColor=e6f0ff" alt="Google AI Studio"> <img src="https://img.shields.io/badge/Claude_API-0d2847?style=flat-square&logo=claude&logoColor=e6f0ff" alt="Claude API"> <img src="https://img.shields.io/badge/RAG-0d2847?style=flat-square" alt="RAG"> <img src="https://img.shields.io/badge/Embeddings-0d2847?style=flat-square" alt="Embeddings"> <img src="https://img.shields.io/badge/Vector_search-0d2847?style=flat-square" alt="Vector search"> <img src="https://img.shields.io/badge/Prompt_engineering-0d2847?style=flat-square" alt="Prompt engineering"> <img src="https://img.shields.io/badge/ChatGPT-0d2847?style=flat-square&logo=openai&logoColor=e6f0ff" alt="ChatGPT"> <img src="https://img.shields.io/badge/Generative_AI_for_ads-0d2847?style=flat-square" alt="Generative AI for ads"> | Jachai analyzer and RAG, DocuSense, prompt-engineering report, AI ads |
+| **Machine learning and data** | <img src="https://img.shields.io/badge/scikit--learn-0d2847?style=flat-square&logo=scikitlearn&logoColor=e6f0ff" alt="scikit-learn"> <img src="https://img.shields.io/badge/Random_Forest-0d2847?style=flat-square" alt="Random Forest"> <img src="https://img.shields.io/badge/LightGBM-0d2847?style=flat-square&logo=lightgbm&logoColor=e6f0ff" alt="LightGBM"> <img src="https://img.shields.io/badge/KNN-0d2847?style=flat-square" alt="KNN"> <img src="https://img.shields.io/badge/SVM-0d2847?style=flat-square" alt="SVM"> <img src="https://img.shields.io/badge/pandas-0d2847?style=flat-square&logo=pandas&logoColor=e6f0ff" alt="pandas"> <img src="https://img.shields.io/badge/NumPy-0d2847?style=flat-square&logo=numpy&logoColor=e6f0ff" alt="NumPy"> <img src="https://img.shields.io/badge/FAISS-0d2847?style=flat-square&logo=meta&logoColor=e6f0ff" alt="FAISS"> <img src="https://img.shields.io/badge/Jupyter-0d2847?style=flat-square&logo=jupyter&logoColor=e6f0ff" alt="Jupyter"> <img src="https://img.shields.io/badge/Open--Meteo_API-0d2847?style=flat-square" alt="Open-Meteo API"> | Air Quality thesis, DocuSense |
+| **Automation and data ops** | <img src="https://img.shields.io/badge/Apps_Script-0d2847?style=flat-square&logo=googleappsscript&logoColor=e6f0ff" alt="Apps Script"> <img src="https://img.shields.io/badge/Google_Sheets-0d2847?style=flat-square&logo=googlesheets&logoColor=e6f0ff" alt="Google Sheets"> <img src="https://img.shields.io/badge/Google_Forms-0d2847?style=flat-square&logo=googleforms&logoColor=e6f0ff" alt="Google Forms"> <img src="https://img.shields.io/badge/Looker_Studio-0d2847?style=flat-square&logo=looker&logoColor=e6f0ff" alt="Looker Studio"> <img src="https://img.shields.io/badge/AppSheet-0d2847?style=flat-square&logo=googleappsheet&logoColor=e6f0ff" alt="AppSheet"> <img src="https://img.shields.io/badge/Make-0d2847?style=flat-square&logo=make&logoColor=e6f0ff" alt="Make"> | Jachai data pipeline, fact-check dashboard, Wing 3 automation |
+| **Testing and QA** | <img src="https://img.shields.io/badge/Vitest-0d2847?style=flat-square&logo=vitest&logoColor=e6f0ff" alt="Vitest"> <img src="https://img.shields.io/badge/Playwright-0d2847?style=flat-square&logo=playwright&logoColor=e6f0ff" alt="Playwright"> <img src="https://img.shields.io/badge/Postman-0d2847?style=flat-square&logo=postman&logoColor=e6f0ff" alt="Postman"> <img src="https://img.shields.io/badge/k6-0d2847?style=flat-square&logo=k6&logoColor=e6f0ff" alt="k6"> <img src="https://img.shields.io/badge/Chrome_DevTools-0d2847?style=flat-square&logo=googlechrome&logoColor=e6f0ff" alt="Chrome DevTools"> <img src="https://img.shields.io/badge/Manual_SQA-0d2847?style=flat-square" alt="Manual SQA"> <img src="https://img.shields.io/badge/Bug_reports-0d2847?style=flat-square" alt="Bug reports"> <img src="https://img.shields.io/badge/Test_plans-0d2847?style=flat-square" alt="Test plans"> | বেপরোয়া (279 tests), Jachai (74 tests), 3 SQA reports |
+| **Security** | <img src="https://img.shields.io/badge/OWASP_ZAP-0d2847?style=flat-square&logo=owasp&logoColor=e6f0ff" alt="OWASP ZAP"> <img src="https://img.shields.io/badge/OWASP_LLM_Top_10-0d2847?style=flat-square&logo=owasp&logoColor=e6f0ff" alt="OWASP LLM Top 10"> <img src="https://img.shields.io/badge/Prompt--injection_testing-0d2847?style=flat-square" alt="Prompt-injection testing"> <img src="https://img.shields.io/badge/Rate_limiting-0d2847?style=flat-square" alt="Rate limiting"> <img src="https://img.shields.io/badge/Input_validation-0d2847?style=flat-square" alt="Input validation"> <img src="https://img.shields.io/badge/Secret_management-0d2847?style=flat-square" alt="Secret management"> <img src="https://img.shields.io/badge/2FA-0d2847?style=flat-square" alt="2FA"> | Jachai AI security assessment and fixes |
+| **DevOps and hosting** | <img src="https://img.shields.io/badge/Git-0d2847?style=flat-square&logo=git&logoColor=e6f0ff" alt="Git"> <img src="https://img.shields.io/badge/GitHub-0d2847?style=flat-square&logo=github&logoColor=e6f0ff" alt="GitHub"> <img src="https://img.shields.io/badge/GitHub_Actions-0d2847?style=flat-square&logo=githubactions&logoColor=e6f0ff" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Docker-0d2847?style=flat-square&logo=docker&logoColor=e6f0ff" alt="Docker"> <img src="https://img.shields.io/badge/Docker_Compose-0d2847?style=flat-square&logo=docker&logoColor=e6f0ff" alt="Docker Compose"> <img src="https://img.shields.io/badge/nginx-0d2847?style=flat-square&logo=nginx&logoColor=e6f0ff" alt="nginx"> <img src="https://img.shields.io/badge/Netlify-0d2847?style=flat-square&logo=netlify&logoColor=e6f0ff" alt="Netlify"> <img src="https://img.shields.io/badge/Vercel-0d2847?style=flat-square&logo=vercel&logoColor=e6f0ff" alt="Vercel"> <img src="https://img.shields.io/badge/GitHub_Pages-0d2847?style=flat-square&logo=githubpages&logoColor=e6f0ff" alt="GitHub Pages"> <img src="https://img.shields.io/badge/Cloudflare-0d2847?style=flat-square&logo=cloudflare&logoColor=e6f0ff" alt="Cloudflare"> | CI on Jachai, MessMate and DocuSense; Docker on CareerPilot and DocuSense |
+| **Design, docs and presenting** | <img src="https://img.shields.io/badge/Figma-0d2847?style=flat-square&logo=figma&logoColor=e6f0ff" alt="Figma"> <img src="https://img.shields.io/badge/Canva-0d2847?style=flat-square&logo=canva&logoColor=e6f0ff" alt="Canva"> <img src="https://img.shields.io/badge/UI/UX-0d2847?style=flat-square" alt="UI/UX"> <img src="https://img.shields.io/badge/PowerPoint_%28Morph%29-0d2847?style=flat-square" alt="PowerPoint (Morph)"> <img src="https://img.shields.io/badge/Word-0d2847?style=flat-square" alt="Word"> <img src="https://img.shields.io/badge/Google_Docs-0d2847?style=flat-square&logo=googledocs&logoColor=e6f0ff" alt="Google Docs"> <img src="https://img.shields.io/badge/ReportLab_PDFs-0d2847?style=flat-square" alt="ReportLab PDFs"> <img src="https://img.shields.io/badge/Technical_writing-0d2847?style=flat-square" alt="Technical writing"> | App UIs, 30 to 90-page reports, thesis and seminar decks |
+| **Leadership** | <img src="https://img.shields.io/badge/Team_lead-0d2847?style=flat-square" alt="Team lead"> <img src="https://img.shields.io/badge/Sprint_planning-0d2847?style=flat-square" alt="Sprint planning"> <img src="https://img.shields.io/badge/Code_review_rules-0d2847?style=flat-square" alt="Code review rules"> <img src="https://img.shields.io/badge/Mentoring-0d2847?style=flat-square" alt="Mentoring"> | Group 5 at YSSE INNOVATION 1.0 |
 
+<sub>Every tool here was used in a project on this page, the internship or the thesis.</sub>
 
-<img src="assets/divider-wave.svg" width="100%" alt="">
+## `05` Experience
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/head-activity-dark.svg">
-  <img src="assets/head-activity-light.svg" width="100%" alt="06 · Activity: Building in public, one commit at a time.">
-</picture>
+| When | Role | What I did |
+|---|---|---|
+| **Dec 2026** | Team Lead, Group 5 · YSSE INNOVATION 1.0 | Planning guides, a 36-hour team workflow, the team repo and Git rules |
+| **Sep – Dec 2026** | IT Intern · YSSE, AI Integration & Cybersecurity wing | Built Jachai across seven assignments: web app, data pipeline, AI plus human review, AI classifier, Gemini analyzer, RAG and an AI security assessment. Tested with Postman, Playwright, k6 and OWASP ZAP. [Week-by-week log](https://internshipportfoloi2.netlify.app/) |
+| **2026** | Product builder | MessMate BD, বেপরোয়া, DocuSense, CareerPilot AI, Pulse, EcoBin |
+| **2025** | Capstone research · East West University (CSE400C) | Air quality prediction for Dhaka with machine learning, now a live app |
+| **University** | Volunteer · EWU Robotics, Science and Telecommunication clubs | Two years with each club |
+
+### Reports I have written
+
+- **SQA bug reports** for a live alumni site (team report, 25 bugs), Jachai's public site (34 bugs, all fixed and retested) and MessMate BD (22 bugs)
+- **AI security and responsible-use assessment** of Jachai: 15 risks, 4 High fixed live, retested
+- **Prompt engineering report** built on real ChatGPT tests
+- **Jachai project report**, a 90-page write-up of the whole build
+
+## `06` Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Majortarif/Majortarif/output/snake-dark.svg">
@@ -196,32 +181,17 @@ My capstone predicts Dhaka's air quality from seven IoT sensor readings with a *
 
 <sub>Redrawn every day from my contribution graph by a GitHub Actions workflow.</sub>
 
-<img src="assets/divider-wave.svg" width="100%" alt="">
+## `07` Contact
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/head-contact-dark.svg">
-  <img src="assets/head-contact-light.svg" width="100%" alt="07 · Contact: Let's turn data into decisions people can trust.">
-</picture>
+| Channel | Link |
+|---|---|
+| Email | [tarifulhoque347@gmail.com](mailto:tarifulhoque347@gmail.com) |
+| LinkedIn | [tariful-hoque-582321259](https://www.linkedin.com/in/tariful-hoque-582321259/) |
+| Portfolio | [myupdatedpersonalportfoloiwebsite.netlify.app](https://myupdatedpersonalportfoloiwebsite.netlify.app/) |
+| Internship log | [internshipportfoloi2.netlify.app](https://internshipportfoloi2.netlify.app/) |
+| GitHub, games and Jachai | [@LCTarif](https://github.com/LCTarif) |
+| GitHub, team work | [@tariful-hoque-dev](https://github.com/tariful-hoque-dev) |
 
-I'm open to AI/ML roles, data projects and research collaborations. Email is the quickest way to reach me: **[tarifulhoque347@gmail.com](mailto:tarifulhoque347@gmail.com)**
-
-Portfolio: **[updatedportfoloiwebsite.netlify.app](https://updatedportfoloiwebsite.netlify.app/)**
-
-<p>
-  <a href="mailto:tarifulhoque347@gmail.com"><img src="assets/btn-email.svg" height="46" alt="Email me"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/tariful-hoque-582321259/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"></a>&nbsp;
-  <a href="https://updatedportfoloiwebsite.netlify.app/"><img src="assets/btn-portfolio.svg" height="46" alt="Visit portfolio"></a>
+<p align="center">
+  <img src="assets/bp-footer.svg" width="100%" alt="A blueprint ruler with a red marker sliding along it. End of drawing, thanks for reading.">
 </p>
-
-<br>
-
-<img src="assets/divider-wave.svg" width="100%" alt="">
-
-<img src="assets/footer.svg" width="100%" alt="Thanks for stopping by. © 2026 Tariful Hoque, Dhaka, Bangladesh.">
-
-<!--
-  The animated SVGs in assets/ are generated by tools/build_assets.py from the
-  portfolio's content and design tokens:
-    python tools/build_assets.py "<path to tariful-portfolio-2026>"
-  The snake is built by .github/workflows/snake.yml into the "output" branch.
--->

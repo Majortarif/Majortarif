@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://myupdatedpersonalportfoloiwebsite.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-ff6b5b?style=for-the-badge&logo=googlechrome&logoColor=0d2847" alt="Portfolio"></a>
+  <a href="https://tariful-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-ff6b5b?style=for-the-badge&logo=googlechrome&logoColor=0d2847" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/tariful-hoque-582321259/"><img src="https://img.shields.io/badge/LinkedIn-ff6b5b?style=for-the-badge&logoColor=0d2847" alt="LinkedIn"></a>
   <a href="mailto:tarifulhoque347@gmail.com"><img src="https://img.shields.io/badge/Email-ff6b5b?style=for-the-badge&logo=gmail&logoColor=0d2847" alt="Email"></a>
   <a href="https://tariful-internship-portfolio.vercel.app"><img src="https://img.shields.io/badge/Internship_log-0d2847?style=for-the-badge&logo=bookstack&logoColor=e6f0ff" alt="Internship log"></a>
@@ -138,7 +138,7 @@ A Bangla-first progressive web app for farmers that keeps working without intern
 | **EcoBin** | Smart waste management dashboard | HTML, Tailwind, JS | [@Majortarif](https://github.com/Majortarif) | <img src="https://img.shields.io/badge/CODE-3d6a9e?style=flat-square" alt="Code"> | [Code](https://github.com/Majortarif/ecobin-smart-waste-dashboard) |
 | **Digital Phonebook** | Contact manager console app | C | [@Majortarif](https://github.com/Majortarif) | <img src="https://img.shields.io/badge/CODE-3d6a9e?style=flat-square" alt="Code"> | [Code](https://github.com/Majortarif/Digital_phone_book) |
 | **AI short ads** | Short promotional ads made with generative AI tools | Generative AI | Drive | <img src="https://img.shields.io/badge/CODE-3d6a9e?style=flat-square" alt="Code"> | [Files](https://drive.google.com/drive/folders/1sht8pv4eu30iUAAp8_G1_nMwnoIfspnC) |
-| **Portfolio 2026** | Projects, experience and photos | HTML, CSS, JS | [@Majortarif](https://github.com/Majortarif) | <img src="https://img.shields.io/badge/LIVE-ff6b5b?style=flat-square" alt="Live"> | [Live](https://myupdatedpersonalportfoloiwebsite.netlify.app/) · [Code](https://github.com/Majortarif/My_portfoloi_website) |
+| **Portfolio 2026** | Projects, experience and photos | HTML, CSS, JS | [@tariful-hoque-dev](https://github.com/tariful-hoque-dev) | <img src="https://img.shields.io/badge/LIVE-ff6b5b?style=flat-square" alt="Live"> | [Live](https://tariful-portfolio.vercel.app/) · [Code](https://github.com/tariful-hoque-dev/tariful-portfolio) |
 | **Internship portfolio** | Week-by-week YSSE internship site | HTML, CSS, JS | [@LCTarif](https://github.com/LCTarif) | <img src="https://img.shields.io/badge/LIVE-ff6b5b?style=flat-square" alt="Live"> | [Live](https://tariful-internship-portfolio.vercel.app) |
 | **g5-practice** | Team practice app for PRs and auto deploys | React, Vite, Vitest, Vercel | [@tariful-hoque-dev](https://github.com/tariful-hoque-dev) | <img src="https://img.shields.io/badge/LIVE-ff6b5b?style=flat-square" alt="Live"> | [Live](https://g5-practice.vercel.app) · [Code](https://github.com/tariful-hoque-dev/g5-practice) |
 
@@ -214,7 +214,7 @@ A Bangla-first progressive web app for farmers that keeps working without intern
 |---|---|
 | Email | [tarifulhoque347@gmail.com](mailto:tarifulhoque347@gmail.com) |
 | LinkedIn | [tariful-hoque-582321259](https://www.linkedin.com/in/tariful-hoque-582321259/) |
-| Portfolio | [myupdatedpersonalportfoloiwebsite.netlify.app](https://myupdatedpersonalportfoloiwebsite.netlify.app/) |
+| Portfolio | [tariful-portfolio.vercel.app](https://tariful-portfolio.vercel.app/) |
 | Internship log | [tariful-internship-portfolio.vercel.app](https://tariful-internship-portfolio.vercel.app) |
 | GitHub, Jachai, TourBuzz BD and my game | [@LCTarif](https://github.com/LCTarif) |
 | GitHub, team work | [@tariful-hoque-dev](https://github.com/tariful-hoque-dev) |

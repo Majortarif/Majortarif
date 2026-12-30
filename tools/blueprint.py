@@ -107,7 +107,7 @@ def hero():
     # title block
     tx, ty, tw, th = W - 336, H - 122, 320, 106
     cells = [('DRAWN BY', 'T. HOQUE', 0, 0, 160), ('SHEET', '1 OF 1', 160, 0, 160),
-             ('CHECKED', '353 AUTOMATED TESTS', 0, 35, 320), ('REV', '2026.12', 0, 70, 106), ('SCALE', '1:1', 106, 70, 107), ('SITE', 'DHAKA BD', 213, 70, 107)]
+             ('CHECKED', '980 AUTOMATED TESTS', 0, 35, 320), ('REV', '2026.12', 0, 70, 106), ('SCALE', '1:1', 106, 70, 107), ('SITE', 'DHAKA BD', 213, 70, 107)]
     b.append(f'<g class="fin" style="animation-delay:1.0s"><rect x="{tx}" y="{ty}" width="{tw}" height="{th}" fill="{PAPER_D}" stroke="{LINE}" stroke-width="1.6"/>')
     for k, v, dx, dy, cw in cells:
         b.append(f'<rect x="{tx+dx}" y="{ty+dy}" width="{cw}" height="35" fill="none" stroke="{LINE}" stroke-width=".8"/>'

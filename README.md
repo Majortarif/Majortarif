@@ -2,6 +2,13 @@
   <img src="assets/bp-hero-v2.svg" width="100%" alt="Blueprint drawing: the name Tariful Hoque is drawn in outline. CSE graduate, East West University. AI and ML, full-stack, SQA and security. A system diagram shows how every app ships: browser, edge API, LLM or RAG, database, tests and deploy. Red note: open to AI/ML roles.">
 </p>
 
+<h3 align="center">AI Engineer &amp; Full-Stack Developer</h3>
+
+<p align="center">
+  RAG, ML, Prompt Engineering &amp; AI Integration | Frontend, Backend &amp; Database | AI UI/UX &amp; SQA<br>
+  Building Real-World Solutions | YSSE | CSE Graduate (East West University)
+</p>
+
 <p align="center">
   <a href="https://myupdatedpersonalportfoloiwebsite.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-ff6b5b?style=for-the-badge&logo=googlechrome&logoColor=0d2847" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/tariful-hoque-582321259/"><img src="https://img.shields.io/badge/LinkedIn-ff6b5b?style=for-the-badge&logoColor=0d2847" alt="LinkedIn"></a>
